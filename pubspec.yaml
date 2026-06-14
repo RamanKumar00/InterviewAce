@@ -1,0 +1,44 @@
+name: interview_ace
+description: "AI-powered interview preparation platform — InterviewAce"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Animations
+  flutter_animate: ^4.5.0
+  lottie: ^3.1.0
+
+  # Typography
+  google_fonts: ^6.2.1
+
+  # File picking
+  file_picker: ^8.1.2
+
+  # State
+  provider: ^6.1.5+1
+
+  # UI extras
+  dotted_border: ^2.1.0
+
+  # Cupertino icons
+  cupertino_icons: ^1.0.8
+  supabase_flutter: ^2.14.1
+  google_sign_in: ^7.2.0
+  font_awesome_flutter: ^11.0.0
+
+  http: any
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
